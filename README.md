@@ -1,4 +1,5 @@
-# ecs-explained
+# ecs-explained-tennis_ball_bouncing
+
 Explain the working on an Entity Component System. 
 
 - Entity (Container) - that hooks everything together
